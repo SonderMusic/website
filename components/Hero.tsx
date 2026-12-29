@@ -1,17 +1,15 @@
-import AppMockup from "./AppMockup";
-import SonderIcon from "./SonderIcon";
 import Wordmark from "./Wordmark";
 
 export default function Hero() {
   return (
     <section aria-label="Introduction" className="hero">
       <div className="container">
-        <h1 className="hero__wordmark">
-          <Wordmark />
-        </h1>
-
         <div className="hero__row">
-          <p className="hero__tagline">your music, from your own server.</p>
+          <h1 className="hero__tagline">
+            your music,
+            <br />
+            from your own server.
+          </h1>
           <div className="hero__side">
             <p className="hero__lead">
               sonder plays your library from any OpenSubsonic server. Point it at your server, sign in, press
@@ -27,8 +25,11 @@ export default function Hero() {
             </div>
           </div>
         </div>
-
-        <AppMockup />
+        <div className="hero__press" aria-hidden="true">
+          <Wordmark />
+          <Wordmark />
+          <Wordmark />
+        </div>
       </div>
     </section>
   );

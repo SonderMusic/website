@@ -1,15 +1,16 @@
+import Signal from "./Signal";
 import StrokeIcon, { ICONS } from "./StrokeIcon";
 
 const FEATURES = [
   {
     title: "gapless playback",
     text: "Albums that were made to flow play without the gaps. Each track picks up exactly where the last one ended.",
-    icon: ICONS.gapless,
+    signal: "wave" as const,
   },
   {
     title: "bit-perfect audio",
     text: "Exclusive output mode bypasses the system mixer for pure, unaltered playback — even over Bluetooth on Android.",
-    icon: ICONS.bitperfect,
+    signal: "steps" as const,
   },
   {
     title: "synced lyrics",
@@ -52,9 +53,11 @@ export default function Features() {
         <div className="feat">
           {FEATURES.map((f) => (
             <article key={f.title} className="card">
-              <div className="card__icon">
-                <StrokeIcon d={f.icon} size={26} strokeWidth={1.75} />
-              </div>
+              {f.signal ? (
+                <Signal kind={f.signal} />
+              ) : (
+                <StrokeIcon d={f.icon} size={34} strokeWidth={1.6} />
+              )}
               <h3 className="card__title">{f.title}</h3>
               <p className="card__text">{f.text}</p>
             </article>
