@@ -162,8 +162,7 @@ p {
 .site-logo svg {
   display: block;
   height: 44px;
-  width: auto;
-  aspect-ratio: 1280 / 200;
+  width: 44px;
 }
 .site-nav {
   display: flex;
