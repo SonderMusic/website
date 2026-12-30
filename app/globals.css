@@ -242,13 +242,20 @@ p {
 }
 
 @media (max-width: 960px) {
+  .hero > .container {
+    padding-inline: 0;
+  }
+  .hero__row {
+    margin-inline: var(--gutter);
+  }
   .hero__tagline {
     font-size: clamp(32px, 6vw, 52px);
     text-wrap: balance;
   }
   .hero__press {
     margin-top: 14%;
-    padding-bottom: calc(8% + 28px);
+    /* Clip one pixel of the translated SVG to prevent a subpixel seam. */
+    padding-bottom: calc(8% - 1px);
   }
 }
 
