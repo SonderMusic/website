@@ -18,6 +18,7 @@ export default function Footer() {
             <a href="/#download">download</a>
             <a href="/privacy">privacy policy</a>
             <a href="/tos">terms of service</a>
+            <a href="/ai-notice">ai notice</a>
             <a href="#top">back to top</a>
           </nav>
         </div>

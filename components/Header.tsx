@@ -10,6 +10,7 @@ export default function Header() {
         <nav className="site-nav" aria-label="Primary">
           <a href="/#features">features</a>
           <a href="/#opensubsonic">opensubsonic</a>
+          <a href="/ai-notice">ai notice</a>
           <a className="btn btn--solid btn--sm" href="/#download">
             get sonder
           </a>
