@@ -11,7 +11,7 @@ export default function Header() {
           <a href="/#features">features</a>
           <a href="/#opensubsonic">opensubsonic</a>
           <a href="/ai-notice">ai notice</a>
-          <a className="btn btn--solid btn--sm" href="/#download">
+          <a className="btn btn--solid btn--sm" href="/download">
             get sonder
           </a>
         </nav>

@@ -13,9 +13,7 @@ export default function Footer() {
             © {SITE.year} sonder · an independent OpenSubsonic client · by {SITE.author}
           </div>
           <nav aria-label="Footer" className="site-footer__nav">
-            <a href="/#features">features</a>
-            <a href="/#opensubsonic">opensubsonic</a>
-            <a href="/#download">download</a>
+            <a href="https://github.com/SonderMusic">github</a>
             <a href="/privacy">privacy policy</a>
             <a href="/tos">terms of service</a>
             <a href="/ai-notice">ai notice</a>

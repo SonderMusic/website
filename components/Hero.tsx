@@ -16,7 +16,7 @@ export default function Hero() {
               play. Your files stay exactly where they are.
             </p>
             <div className="hero__cta">
-              <a className="btn btn--solid" href="#download">
+              <a className="btn btn--solid" href="/download">
                 download
               </a>
               <a className="btn btn--outline" href="#opensubsonic">

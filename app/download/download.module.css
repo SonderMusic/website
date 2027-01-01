@@ -1,0 +1,93 @@
+.page {
+  background: var(--paper);
+  color: var(--ink);
+  padding: 18px 0 clamp(56px, 7vw, 110px);
+}
+.page :focus-visible { outline-color: var(--ink); }
+.intro h1, .platform h2 {
+  font: 700 clamp(32px, 5vw, 72px)/1.06 var(--display);
+  letter-spacing: -0.04em;
+}
+.platform h2 { font-size: clamp(24px, 2.5vw, 36px); }
+.platform { scroll-margin-top: 20px; }
+.platform + .platform { margin-top: 34px; }
+.platform header {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 14px;
+  align-items: baseline;
+  padding-bottom: 15px;
+  border-bottom: 2px solid;
+}
+.platform header span, .file small, .file b {
+  font: 500 13px var(--mono);
+  color: var(--grey);
+}
+.platform strong {
+  margin-left: auto;
+  font-size: 15px;
+  font-weight: 600;
+}
+.file {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 66px;
+  font-weight: 550;
+  text-decoration: none;
+}
+.file + .file { border-top: 1px solid color-mix(in srgb, var(--ink) 20%, transparent); }
+.file span { margin-right: auto; }
+.file b {
+  background: var(--ink);
+  color: var(--paper);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  min-width: 154px;
+  border-radius: 40px;
+  padding: 12px 18px;
+}
+.file:hover span { text-decoration: underline; text-underline-offset: 4px; }
+.file:hover b { opacity: .8; }
+.layout {
+  display: grid;
+  grid-template-columns: 44% 1fr;
+  gap: 6%;
+}
+.intro {
+  position: relative;
+  overflow: hidden;
+  background: var(--ink);
+  color: var(--paper);
+  border-top-right-radius: var(--corner);
+  padding: 3vw;
+}
+.record {
+  position: absolute;
+  width: 120%;
+  left: -10%;
+  top: 36%;
+}
+.record svg:first-child { width: 100%; display: block; }
+.record svg:last-child {
+  position: absolute;
+  width: 20%;
+  height: 20%;
+  inset: 40%;
+  color: var(--ink);
+}
+@media (max-width: 1060px) {
+  .file small { display: none; }
+}
+@media (max-width: 760px) {
+  .layout { display: block; }
+  .intro { padding: 6vw; margin-bottom: 32px; }
+  .intro h1 { max-width: 60%; font-size: 7vw; }
+  .record { width: 48%; left: 58%; top: 50%; transform: translateY(-50%); }
+  .file b { min-width: 0; padding: 12px; gap: 6px; font-size: 12px; }
+  .file { font-size: 15px; }
+  .platform strong { font-size: 13px; }
+  .platform header { gap: 6px 10px; }
+}
